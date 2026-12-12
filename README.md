@@ -1,6 +1,6 @@
 # Text Editor (micro)
 
-A lightweight, terminal-based text editor written in modern C++.
+A lightweight, terminal-based text editor.
 
 ## Quick Install
 
